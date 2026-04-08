@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "author": "GitHub Copilot",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 50, "left": 50, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -118.8,
+      "left": 263,
+      "attrs": { "color": "red", "label": "LED 1" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -61.2,
+      "left": 23,
+      "attrs": { "color": "green", "label": "LED 2" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "buzzer",
+      "top": -122.4,
+      "left": 145.8,
+      "attrs": { "volume": "0.8" }
+    },
+    {
+      "type": "chip-sw420-vibration-sensor",
+      "id": "vib1",
+      "top": -18.18,
+      "left": 484.8,
+      "attrs": { "sensitivity": "5" }
+    },
+    {
+      "type": "chip-sw420-vibration-sensor",
+      "id": "vib2",
+      "top": 150,
+      "left": 500,
+      "attrs": { "sensitivity": "5" }
+    }
+  ],
+  "connections": [
+    [ "led1:A", "uno:2", "orange", [] ],
+    [ "led1:C", "uno:GND", "black", [] ],
+    [ "led2:A", "uno:6", "cyan", [] ],
+    [ "led2:C", "uno:GND", "black", [] ],
+    [ "buzzer:2", "uno:4", "red", [] ],
+    [ "buzzer:1", "uno:GND", "black", [] ],
+    [ "vib1:VCC", "uno:5V", "red", [ "h-48", "v278.4", "h-230.4", "v-27.3" ] ],
+    [ "vib1:GND", "uno:GND", "black", [] ],
+    [ "vib2:VCC", "uno:5V", "red", [ "h-53.6", "v139.02", "h-241.2" ] ],
+    [ "vib2:GND", "uno:GND", "black", [] ],
+    [ "vib1:GND", "uno:GND.1", "black", [ "h0" ] ],
+    [ "vib1:DO", "uno:3", "yellow", [ "v28.8", "h-316.39" ] ],
+    [ "buzzer:1", "uno:GND.1", "black", [ "h-9.6", "v97.4" ] ],
+    [ "led1:C", "uno:GND.1", "black", [ "h-47.6", "v96", "h-64.9" ] ],
+    [ "led2:C", "uno:GND.1", "black", [ "v38.4", "h127.5" ] ],
+    [ "vib2:GND", "uno:GND.3", "black", [ "h-5.6", "v158.22", "h-259.2" ] ],
+    [ "vib2:DO", "uno:A5", "yellow", [ "v-4.98", "h34.61", "v124.8", "h-297.6" ] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Modulo Sensor de Vibracion SW-420",
+  "author": "GitHub Copilot",
+  "version": "1.0.0",
+  "pins": [
+    "VCC",
+    "GND",
+    "DO"
+  ],
+  "controls": [
+    {
+      "id": "trigger",
+      "label": "Activar vibracion (0=Apagado, 1=Encendido)",
+      "type": "range",
+      "min": 0,
+      "max": 1,
+      "step": 1,
+      "initial": "0"
+    },
+    {
+      "id": "sensitivity",
+      "label": "Sensibilidad",
+      "type": "range",
+      "min": 1,
+      "max": 10,
+      "step": 1,
+      "initial": "5"
+    }
+  ]
+}
